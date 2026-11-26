@@ -1,9 +1,8 @@
-﻿using System;
+﻿Auto? nowySamochod = null;
 
 Console.WriteLine("Wybierz opcję:");
 Console.WriteLine("1. Dodaj Auto");
 Console.WriteLine("2. Wybierz Działanie");
-
 
 switch (Console.ReadLine())
 {
@@ -19,13 +18,18 @@ switch (Console.ReadLine())
         int przebieg = Convert.ToInt32(Console.ReadLine());
         Console.Write("Rocznik: ");
         int rocznik = Convert.ToInt32(Console.ReadLine());
-        Samochod = new Auto(cena, model, marka, przebieg, rocznik);
+        nowySamochod = new Auto(cena, model, marka, przebieg, rocznik);
         Console.WriteLine("Samochód został dodany.");
         break;
-    case "2"
+    case "2":
+        if (nowySamochod is null)
+        {
+            Console.WriteLine("Najpierw dodaj samochód.");
+            break;
+        }
 
-                Console.WriteLine("Wybierz działanie:");
-        Console.WriteLine("1. Prowadz");
+        Console.WriteLine("Wybierz działanie:");
+        Console.WriteLine("1. Prowadź");
         Console.WriteLine("2. Zatrzymaj");
         Console.WriteLine("3. Opisz");
         Console.WriteLine("4. Promocja");
