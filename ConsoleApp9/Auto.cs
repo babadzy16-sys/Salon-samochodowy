@@ -29,7 +29,7 @@ public class Auto
     public
     void Promocja(double procent)
     {
-        Cena -= Cena * 0.1;
+        Cena -= Cena * (procent / 100);
         Console.WriteLine("Nowa cena na Black Friday: {0} zł", Cena);
     }
   
