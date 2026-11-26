@@ -1,7 +1,3 @@
-﻿// Aplikacja salon samochodów.
-// Właściwości: cena, model, marka, przebieg, rocznik.
-// Metody: Prowadz(), Zatrzymaj(), Opisz(), Promocja().
-// Menu i formularz dodawania nowego samochodu znajdują się w Program.cs.
 public class Auto
 {
     private double Cena;
